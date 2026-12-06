@@ -339,3 +339,14 @@ ol {
   object-fit: cover;
   object-position: center;
 }
+
+
+/* Высота правой колонки соответствует заголовку и видимой области списка. */
+.content__details {
+  height: 536px;
+}
+
+.content__list-container {
+  flex: 0 0 298px;
+  height: 298px;
+}
